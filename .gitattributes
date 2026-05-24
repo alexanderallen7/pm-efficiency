@@ -1,0 +1,7 @@
+# Normalize all text files to LF in the repository (silences CRLF warnings and
+# keeps line endings consistent for reviewers on any OS).
+* text=auto eol=lf
+
+# Treat binary assets as binary (no line-ending or diff munging).
+*.png binary
+*.db binary
