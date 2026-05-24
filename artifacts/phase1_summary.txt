@@ -1,0 +1,38 @@
+PHASE 1 — cross-platform pricing efficiency (liquid matched pairs)
+==============================================================================
+aligned buckets (raw): 86151   after quality filter (Kalshi quote width <= 0.15): 80966
+distinct pairs analyzed: 2637
+
+SPREAD (|Kalshi - Polymarket|, probability units)
+ buckets  pairs  mean_spread  median_spread  p90   p99
+ 80966.0 2637.0      0.01127          0.005 0.02 0.105
+
+by market type:
+market_type  buckets  pairs  mean_spread  median_spread   p90   p99
+  moneyline  34426.0  499.0     0.013456          0.010 0.030 0.095
+     spread  18459.0  857.0     0.008889          0.005 0.015 0.095
+      total  28081.0 1281.0     0.010155          0.005 0.015 0.165
+
+by league:
+league  buckets  pairs  mean_spread  median_spread   p90   p99
+   MLB  56660.0 2046.0     0.011730          0.005 0.025 0.105
+   NBA  11301.0  312.0     0.008578          0.005 0.020 0.060
+   NHL  13005.0  279.0     0.011605          0.005 0.020 0.190
+
+CONVERGENCE — spread vs hours to resolution:
+ttr_bin  count     mean  median
+   0-1h   2551 0.014902  0.0045
+   1-3h   4816 0.010906  0.0050
+   3-6h   7017 0.005357  0.0050
+  6-12h  12939 0.005937  0.0050
+ 12-24h  21980 0.007198  0.0050
+   1-2d  18513 0.011318  0.0100
+   2-7d  13139 0.025823  0.0150
+    7d+     11 0.045455  0.0450
+
+FEE-AWARE TRADEABILITY (round-trip fees both sides; UPPER BOUND — excludes Polymarket book/execution cost):
+market_type  pairs  pairs_ever_tradeable  pct_ever_tradeable  median_tradeable_hours  mean_net_edge_when_tradeable
+  moneyline  499.0                 466.0                93.4                    12.0                      0.020352
+     spread  857.0                 638.0                74.4                     1.0                      0.037887
+      total 1281.0                 970.0                75.7                     2.0                      0.041266
+        ALL 2637.0                2074.0                78.6                     2.0                      0.027682

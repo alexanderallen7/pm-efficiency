@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# SQLite DB (~1.2 GB) is regenerable from the cache — never commit it.
+data/pm.db
+data/pm.db-wal
+data/pm.db-shm
+data/pm.db-journal
+
+# Raw API response cache (~765 MB, 9k files). Too large for git; it's the local
+# reproducibility layer. Repopulate with `make data` (one online run). See README.
+data/cache/
+
+# Run logs (the committed deliverables are the results in artifacts/, not logs).
+artifacts/*_log.txt
+*.log

@@ -1,0 +1,5 @@
+market_type,pairs,pairs_ever_tradeable,pct_ever_tradeable,median_tradeable_hours,mean_net_edge_when_tradeable
+moneyline,499.0,466.0,93.4,12.0,0.02035186825012079
+spread,857.0,638.0,74.4,1.0,0.03788720531687403
+total,1281.0,970.0,75.7,2.0,0.04126596314702183
+ALL,2637.0,2074.0,78.6,2.0,0.02768152162617674

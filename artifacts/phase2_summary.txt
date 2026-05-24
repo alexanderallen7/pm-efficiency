@@ -1,0 +1,22 @@
+PHASE 2 — lead-lag (liquid moneyline, 1-min returns)
+==============================================================================
+pairs analyzed: 690   skipped: {'too_inactive': 10}
+median update density per minute  kalshi=0.05  polymarket=0.06
+(if one is much lower, forward-fill biases it toward 'lagging' — read with care)
+
+CROSS-CORRELATION (peak lag; +=Kalshi leads, -=Polymarket leads)
+  median best lag: +0.0 min   mean: +0.01 min
+  Kalshi leads: 5 (1%)   Polymarket leads: 0 (0%)   simultaneous: 685 (99%)
+  aggregate mean cross-correlation peaks at lag +0 min (corr=0.863)
+
+GRANGER CAUSALITY (maxlag=5 min, alpha=0.05; predictive precedence, NOT causation)
+  kalshi_leads  : 6 (1%)
+  poly_leads    : 8 (1%)
+  bidirectional : 676 (98%)
+  none          : 0 (0%)
+  NOTE: 700-way multiple testing — treat single-pair p-values as descriptive.
+
+by league (cross-corr median best lag, min):
+  MLB  n=533  median=+0.0  kalshi_leads=2 poly_leads=0
+  NBA  n=70   median=+0.0  kalshi_leads=2 poly_leads=0
+  NHL  n=87   median=+0.0  kalshi_leads=1 poly_leads=0

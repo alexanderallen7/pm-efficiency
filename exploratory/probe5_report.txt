@@ -1,0 +1,557 @@
+
+======================================================================
+A1  Kalshi candidate game/spread/total series by league (ticker -> title)
+======================================================================
+
+  NBA:
+    KXNBA1HSPREAD              Pro Basketball 1st Half Spread
+    KXNBA1HTOTAL               NBA 1st Half Total Points
+    KXNBA1QSPREAD              Pro Basketball 1st Quarter Spread
+    KXNBA1QTOTAL               NBA 1st Quarter Total
+    KXNBA2HSPREAD              Pro Basketball 2nd Half Spread
+    KXNBA2HTOTAL               NBA 2nd Half Total Points
+    KXNBA2QSPREAD              Pro Basketball 2nd Quarter Spread
+    KXNBA2QTOTAL               NBA 1st Quarter Total
+    KXNBA3QSPREAD              Pro Basketball 3rd Quarter Spread
+    KXNBA3QTOTAL               NBA 3rd Quarter Total
+    KXNBA4QSPREAD              Pro Basketball 4th Quarter Spread
+    KXNBA4QTOTAL               NBA 4th Quarter Total
+    KXNBAALLSTARGAME           NBA All-Star Game Winner
+    KXNBACELEBRITYGAME         Pro Basketball All-Star Celebrity Game
+    KXNBAFINALSVIEWERGAME7     NBA finals viewership
+    KXNBAGAME                  Professional Basketball Game
+    KXNBAGAME7                 NBA Series that Go to a Game 7
+    KXNBAGAMES                 NBA games
+    KXNBASERIESGAMES           NBA Series Total Games
+    KXNBASERIESSPREAD          NBA Series Game Spread
+    KXNBASPREAD                Pro Basketball Spread
+    KXNBATEAMTOTAL             NBA Team Total
+    KXNBATOTAL                 Pro Basketball Total Points
+
+  MLB:
+    KXMLBASGAME                Professional Baseball All-Star Game
+    KXMLBF5SPREAD              First 5 Innings Spread
+    KXMLBF5TOTAL               First 5 Innings Total
+    KXMLBGAME                  Professional Baseball Game
+    KXMLBSERIESGAMETOTAL       Professional Baseball Series Total Games
+    KXMLBSPREAD                Pro Baseball Spread
+    KXMLBSTGAME                Pro Baseball Spring Training game
+    KXMLBTEAMTOTAL             Pro Baseball Team Total
+    KXMLBTOTAL                 Pro Baseball Total Points
+
+  NHL:
+    KXNHLGAME                  NHL Game
+    KXNHLSERIESGAMES           NHL Series Total Games
+    KXNHLSERIESSPREAD          NHL Series Game Spread
+    KXNHLSPREAD                NHL Spread
+    KXNHLTOTAL                 NHL Goal Total
+
+  NFL:
+    KXNFL1HSPREAD              NFL 1st Half Spread
+    KXNFL1HTOTAL               NFL 1st  Half Total Points
+    KXNFL1QSPREAD              Pro Football 1st Quarter Spread
+    KXNFL1QTOTAL               Pro Football 1st Quarter Total
+    KXNFL2HSPREAD              Pro Football 2nd Half Spread
+    KXNFL2HTOTAL               Pro Football 2nd Half Total
+    KXNFL2QSPREAD              Pro Football 2nd Quarter Spread
+    KXNFL2QTOTAL               Pro Football 2nd Quarter Total
+    KXNFL3QSPREAD              Pro Football 3rd Quarter Spread
+    KXNFL3QTOTAL               Pro Football 3rd Quarter Total
+    KXNFL4QSPREAD              Pro Football 4th Quarter Spread
+    KXNFL4QTOTAL               Pro Football 4th Quarter Total
+    KXNFLCELEBRITYGAME         Pro Football Celebrity Flag Football Game
+    KXNFLGAME                  Professional Football Game
+    KXNFLGAMEFG                Pro Football Field Goals
+    KXNFLGAMESACK              Pro Football Sacks
+    KXNFLGAMETD                Pro Football Touchdowns
+    KXNFLGAMETO                Pro Football Turnovers
+    KXNFLPREPACKSGPSPREAD      MVE NFL Pre Pack
+    KXNFLSPREAD                Pro Football Spread
+    KXNFLTEAMTOTAL             Pro Football Team Total Points
+    KXNFLTOTAL                 Pro Football Total Points
+
+======================================================================
+A2  Kalshi recent settled sample per candidate series
+======================================================================
+
+  KXNBA2HTOTAL (NBA): 6 sampled
+    ticker='KXNBA2HTOTAL-26MAY23NYKCLE-99'
+        title='New York vs Cleveland: Second Half Total?'
+        yes_sub='Over 99.5 2H points scored' no_sub='Over 99.5 2H points scored'
+        result='yes' open=2026-05-22T12:36:00Z close=2026-05-24T02:57:15Z event='KXNBA2HTOTAL-26MAY23NYKCLE'
+    ticker='KXNBA2HTOTAL-26MAY23NYKCLE-96'
+        title='New York vs Cleveland: Second Half Total?'
+        yes_sub='Over 96.5 2H points scored' no_sub='Over 96.5 2H points scored'
+        result='yes' open=2026-05-22T12:36:00Z close=2026-05-24T02:57:15Z event='KXNBA2HTOTAL-26MAY23NYKCLE'
+    ticker='KXNBA2HTOTAL-26MAY23NYKCLE-93'
+        title='New York vs Cleveland: Second Half Total?'
+        yes_sub='Over 93.5 2H points scored' no_sub='Over 93.5 2H points scored'
+        result='yes' open=2026-05-22T12:36:00Z close=2026-05-24T02:57:15Z event='KXNBA2HTOTAL-26MAY23NYKCLE'
+    ticker='KXNBA2HTOTAL-26MAY23NYKCLE-117'
+        title='New York vs Cleveland: Second Half Total?'
+        yes_sub='Over 117.5 2H points scored' no_sub='Over 117.5 2H points scored'
+        result='no' open=2026-05-22T12:36:00Z close=2026-05-24T02:57:16Z event='KXNBA2HTOTAL-26MAY23NYKCLE'
+
+  KXNBASERIESSPREAD (NBA): 6 sampled
+    ticker='KXNBASERIESSPREAD-26CLENYKECF-CLE3'
+        title='Will Cleveland cover -2.5 games in the Cleveland vs New York Eastern Conference Finals series in the 2026 Pro Basketball Playoffs?'
+        yes_sub='Cleveland -2.5 games' no_sub='Cleveland -2.5 games'
+        result='no' open=2026-05-18T03:05:00Z close=2026-05-22T02:45:54Z event='KXNBASERIESSPREAD-26CLENYKECF'
+    ticker='KXNBASERIESSPREAD-26SASOKCWCF-SAS3'
+        title='Will San Antonio cover -2.5 games in the San Antonio vs Oklahoma City Western Conference Finals series in the 2026 Pro Basketball Playoffs?'
+        yes_sub='San Antonio -2.5 games' no_sub='San Antonio -2.5 games'
+        result='no' open=2026-05-16T05:00:00Z close=2026-05-23T03:26:10Z event='KXNBASERIESSPREAD-26SASOKCWCF'
+    ticker='KXNBASERIESSPREAD-26CLEDETR2-DET3'
+        title='Will Detroit cover -2.5 games in the Cleveland vs Detroit 2nd Round series in the 2026 Pro Basketball Playoffs?'
+        yes_sub='Detroit -2.5 games' no_sub='Detroit -2.5 games'
+        result='no' open=2026-05-04T03:05:00Z close=2026-05-12T02:43:43Z event='KXNBASERIESSPREAD-26CLEDETR2'
+    ticker='KXNBASERIESSPREAD-26CLEDETR2-DET2'
+        title='Will Detroit cover -1.5 games in the Cleveland vs Detroit 2nd Round series in the 2026 Pro Basketball Playoffs?'
+        yes_sub='Detroit -1.5 games' no_sub='Detroit -1.5 games'
+        result='no' open=2026-05-04T03:05:00Z close=2026-05-14T03:14:48Z event='KXNBASERIESSPREAD-26CLEDETR2'
+
+  KXNBA1HSPREAD (NBA): 6 sampled
+    ticker='KXNBA1HSPREAD-26MAY23NYKCLE-CLE23'
+        title='Will Cleveland win the 1H by over 23.5 points?'
+        yes_sub='Cleveland wins the 1H by over 23.5 points' no_sub='Cleveland wins the 1H by over 23.5 points'
+        result='no' open=2026-05-22T06:16:00Z close=2026-05-24T01:20:58Z event='KXNBA1HSPREAD-26MAY23NYKCLE'
+    ticker='KXNBA1HSPREAD-26MAY23NYKCLE-CLE20'
+        title='Will Cleveland win the 1H by over 20.5 points?'
+        yes_sub='Cleveland wins the 1H by over 20.5 points' no_sub='Cleveland wins the 1H by over 20.5 points'
+        result='no' open=2026-05-22T06:16:00Z close=2026-05-24T01:20:59Z event='KXNBA1HSPREAD-26MAY23NYKCLE'
+    ticker='KXNBA1HSPREAD-26MAY23NYKCLE-NYK16'
+        title='Will New York win the 1H by over 16.5 points?'
+        yes_sub='New York wins the 1H by over 16.5 points' no_sub='New York wins the 1H by over 16.5 points'
+        result='no' open=2026-05-22T06:16:00Z close=2026-05-24T01:21:06Z event='KXNBA1HSPREAD-26MAY23NYKCLE'
+    ticker='KXNBA1HSPREAD-26MAY23NYKCLE-NYK19'
+        title='Will New York win the 1H by over 19.5 points?'
+        yes_sub='New York wins the 1H by over 19.5 points' no_sub='New York wins the 1H by over 19.5 points'
+        result='no' open=2026-05-22T06:16:00Z close=2026-05-24T01:21:06Z event='KXNBA1HSPREAD-26MAY23NYKCLE'
+
+  KXNBATOTAL (NBA): 6 sampled
+    ticker='KXNBATOTAL-26MAY23NYKCLE-243'
+        title='Game 3: New York at Cleveland: Total Points'
+        yes_sub='Over 243.5 points scored' no_sub='Over 243.5 points scored'
+        result='no' open=2026-05-24T01:05:00Z close=2026-05-24T02:53:18Z event='KXNBATOTAL-26MAY23NYKCLE'
+    ticker='KXNBATOTAL-26MAY23NYKCLE-240'
+        title='Game 3: New York at Cleveland: Total Points'
+        yes_sub='Over 240.5 points scored' no_sub='Over 240.5 points scored'
+        result='no' open=2026-05-24T01:05:00Z close=2026-05-24T02:53:18Z event='KXNBATOTAL-26MAY23NYKCLE'
+    ticker='KXNBATOTAL-26MAY23NYKCLE-237'
+        title='Game 3: New York at Cleveland: Total Points'
+        yes_sub='Over 237.5 points scored' no_sub='Over 237.5 points scored'
+        result='no' open=2026-05-24T01:05:00Z close=2026-05-24T02:53:18Z event='KXNBATOTAL-26MAY23NYKCLE'
+    ticker='KXNBATOTAL-26MAY23NYKCLE-234'
+        title='Game 3: New York at Cleveland: Total Points'
+        yes_sub='Over 234.5 points scored' no_sub='Over 234.5 points scored'
+        result='no' open=2026-05-24T01:05:00Z close=2026-05-24T02:53:18Z event='KXNBATOTAL-26MAY23NYKCLE'
+
+  KXNBAGAME7 (NBA): 5 sampled
+    ticker='KXNBAGAME7-26-8'
+        title='Will there be at least 8 series that go to Game 7 in the 2026 Pro Basketball Playoffs?'
+        yes_sub='8+ series' no_sub='8+ series'
+        result='no' open=2026-04-18T16:30:00Z close=2026-05-16T14:24:06Z event='KXNBAGAME7-26'
+    ticker='KXNBAGAME7-26-4'
+        title='Will there be at least 4 series that go to Game 7 in the 2026 Pro Basketball Playoffs?'
+        yes_sub='4+ series' no_sub='4+ series'
+        result='yes' open=2026-04-18T16:30:00Z close=2026-05-16T14:23:48Z event='KXNBAGAME7-26'
+    ticker='KXNBAGAME7-26-3'
+        title='Will there be at least 3 series that go to Game 7 in the 2026 Pro Basketball Playoffs?'
+        yes_sub='3+ series' no_sub='3+ series'
+        result='yes' open=2026-04-18T16:30:00Z close=2026-05-02T17:01:44Z event='KXNBAGAME7-26'
+    ticker='KXNBAGAME7-26-2'
+        title='Will there be at least 2 series that go to Game 7 in the 2026 Pro Basketball Playoffs?'
+        yes_sub='2+ series' no_sub='2+ series'
+        result='yes' open=2026-04-18T16:30:00Z close=2026-05-02T17:01:44Z event='KXNBAGAME7-26'
+
+  KXNBASPREAD (NBA): 6 sampled
+    ticker='KXNBASPREAD-26MAY23NYKCLE-NYK26'
+        title='New York wins by over 26.5 points?'
+        yes_sub='New York wins by over 26.5 points' no_sub='New York wins by over 26.5 points'
+        result='no' open=2026-05-24T01:24:00Z close=2026-05-24T02:53:29Z event='KXNBASPREAD-26MAY23NYKCLE'
+    ticker='KXNBASPREAD-26MAY23NYKCLE-NYK25'
+        title='New York wins by over 25.5 points?'
+        yes_sub='New York wins by over 25.5 points' no_sub='New York wins by over 25.5 points'
+        result='no' open=2026-05-24T00:43:00Z close=2026-05-24T02:53:28Z event='KXNBASPREAD-26MAY23NYKCLE'
+    ticker='KXNBASPREAD-26MAY23NYKCLE-NYK22'
+        title='New York wins by over 22.5 points?'
+        yes_sub='New York wins by over 22.5 points' no_sub='New York wins by over 22.5 points'
+        result='no' open=2026-05-24T00:43:00Z close=2026-05-24T02:53:28Z event='KXNBASPREAD-26MAY23NYKCLE'
+    ticker='KXNBASPREAD-26MAY23NYKCLE-NYK21'
+        title='New York wins by over 21.5 points?'
+        yes_sub='New York wins by over 21.5 points' no_sub='New York wins by over 21.5 points'
+        result='no' open=2026-05-24T00:34:00Z close=2026-05-24T02:53:28Z event='KXNBASPREAD-26MAY23NYKCLE'
+
+  KXNBASERIESGAMES (NBA): 6 sampled
+    ticker='KXNBASERIESGAMES-26SASOKCWCF-5'
+        title='Will there be over 4.5 total games in the San Antonio vs Oklahoma City Western Conference Finals series in the 2026 Pro Basketball Playoffs?'
+        yes_sub='Over 4.5 total games' no_sub='Over 4.5 total games'
+        result='yes' open=2026-05-16T05:05:00Z close=2026-05-21T03:09:09Z event='KXNBASERIESGAMES-26SASOKCWCF'
+    ticker='KXNBASERIESGAMES-26CLEDETR2-7'
+        title='Will there be over 6.5 total games in the Cleveland vs Detroit 2nd Round series in the 2026 Pro Basketball Playoffs?'
+        yes_sub='Over 6.5 total games' no_sub='Over 6.5 total games'
+        result='yes' open=2026-05-04T03:10:00Z close=2026-05-16T01:50:26Z event='KXNBASERIESGAMES-26CLEDETR2'
+    ticker='KXNBASERIESGAMES-26CLEDETR2-6'
+        title='Will there be over 5.5 total games in the Cleveland vs Detroit 2nd Round series in the 2026 Pro Basketball Playoffs?'
+        yes_sub='Over 5.5 total games' no_sub='Over 5.5 total games'
+        result='yes' open=2026-05-04T03:10:00Z close=2026-05-12T02:44:27Z event='KXNBASERIESGAMES-26CLEDETR2'
+    ticker='KXNBASERIESGAMES-26CLEDETR2-5'
+        title='Will there be over 4.5 total games in the Cleveland vs Detroit 2nd Round series in the 2026 Pro Basketball Playoffs?'
+        yes_sub='Over 4.5 total games' no_sub='Over 4.5 total games'
+        result='yes' open=2026-05-04T03:10:00Z close=2026-05-09T21:56:24Z event='KXNBASERIESGAMES-26CLEDETR2'
+
+  KXNBA2HSPREAD (NBA): 6 sampled
+    ticker='KXNBA2HSPREAD-26MAY23NYKCLE-NYK7'
+        title='Will New York win the 2H by over 7.5 points?'
+        yes_sub='New York wins the 2H by over 7.5 points' no_sub='New York wins the 2H by over 7.5 points'
+        result='no' open=2026-05-22T12:36:00Z close=2026-05-24T02:57:16Z event='KXNBA2HSPREAD-26MAY23NYKCLE'
+    ticker='KXNBA2HSPREAD-26MAY23NYKCLE-NYK4'
+        title='Will New York win the 2H by over 4.5 points?'
+        yes_sub='New York wins the 2H by over 4.5 points' no_sub='New York wins the 2H by over 4.5 points'
+        result='yes' open=2026-05-22T12:36:00Z close=2026-05-24T02:57:16Z event='KXNBA2HSPREAD-26MAY23NYKCLE'
+    ticker='KXNBA2HSPREAD-26MAY23NYKCLE-NYK16'
+        title='Will New York win the 2H by over 16.5 points?'
+        yes_sub='New York wins the 2H by over 16.5 points' no_sub='New York wins the 2H by over 16.5 points'
+        result='no' open=2026-05-22T12:36:00Z close=2026-05-24T02:57:16Z event='KXNBA2HSPREAD-26MAY23NYKCLE'
+    ticker='KXNBA2HSPREAD-26MAY23NYKCLE-NYK13'
+        title='Will New York win the 2H by over 13.5 points?'
+        yes_sub='New York wins the 2H by over 13.5 points' no_sub='New York wins the 2H by over 13.5 points'
+        result='no' open=2026-05-22T12:36:00Z close=2026-05-24T02:57:16Z event='KXNBA2HSPREAD-26MAY23NYKCLE'
+
+  KXNBA1HTOTAL (NBA): 6 sampled
+    ticker='KXNBA1HTOTAL-26MAY23NYKCLE-98'
+        title='New York vs Cleveland: First Half Total?'
+        yes_sub='Over 98.5 1H points scored' no_sub='Over 98.5 1H points scored'
+        result='yes' open=2026-05-22T05:35:00Z close=2026-05-24T01:13:16Z event='KXNBA1HTOTAL-26MAY23NYKCLE'
+    ticker='KXNBA1HTOTAL-26MAY23NYKCLE-122'
+        title='New York vs Cleveland: First Half Total?'
+        yes_sub='Over 122.5 1H points scored' no_sub='Over 122.5 1H points scored'
+        result='no' open=2026-05-22T05:35:00Z close=2026-05-24T02:53:17Z event='KXNBA1HTOTAL-26MAY23NYKCLE'
+    ticker='KXNBA1HTOTAL-26MAY23NYKCLE-119'
+        title='New York vs Cleveland: First Half Total?'
+        yes_sub='Over 119.5 1H points scored' no_sub='Over 119.5 1H points scored'
+        result='no' open=2026-05-22T05:35:00Z close=2026-05-24T02:53:17Z event='KXNBA1HTOTAL-26MAY23NYKCLE'
+    ticker='KXNBA1HTOTAL-26MAY23NYKCLE-116'
+        title='New York vs Cleveland: First Half Total?'
+        yes_sub='Over 116.5 1H points scored' no_sub='Over 116.5 1H points scored'
+        result='no' open=2026-05-22T05:35:00Z close=2026-05-24T02:53:17Z event='KXNBA1HTOTAL-26MAY23NYKCLE'
+
+  KXNBATEAMTOTAL (NBA): 6 sampled
+    ticker='KXNBATEAMTOTAL-26MAY23NYKCLE-NYK98'
+        title='Will New York score over 98.5 points?'
+        yes_sub='New York over 98.5 points scored' no_sub='New York over 98.5 points scored'
+        result='yes' open=2026-05-22T02:46:00Z close=2026-05-24T02:25:25Z event='KXNBATEAMTOTAL-26MAY23NYKCLE'
+    ticker='KXNBATEAMTOTAL-26MAY23NYKCLE-NYK95'
+        title='Will New York score over 95.5 points?'
+        yes_sub='New York over 95.5 points scored' no_sub='New York over 95.5 points scored'
+        result='yes' open=2026-05-22T02:46:00Z close=2026-05-24T02:25:25Z event='KXNBATEAMTOTAL-26MAY23NYKCLE'
+    ticker='KXNBATEAMTOTAL-26MAY23NYKCLE-NYK119'
+        title='Will New York score over 119.5 points?'
+        yes_sub='New York over 119.5 points scored' no_sub='New York over 119.5 points scored'
+        result='yes' open=2026-05-22T02:46:00Z close=2026-05-24T02:53:20Z event='KXNBATEAMTOTAL-26MAY23NYKCLE'
+    ticker='KXNBATEAMTOTAL-26MAY23NYKCLE-NYK116'
+        title='Will New York score over 116.5 points?'
+        yes_sub='New York over 116.5 points scored' no_sub='New York over 116.5 points scored'
+        result='yes' open=2026-05-22T02:46:00Z close=2026-05-24T02:53:20Z event='KXNBATEAMTOTAL-26MAY23NYKCLE'
+
+  KXNBAGAME (NBA): 6 sampled
+    ticker='KXNBAGAME-26MAY23NYKCLE-NYK'
+        title='Game 3: New York at Cleveland Winner?'
+        yes_sub='New York' no_sub='New York'
+        result='yes' open=2026-05-18T03:39:00Z close=2026-05-24T02:47:09Z event='KXNBAGAME-26MAY23NYKCLE'
+    ticker='KXNBAGAME-26MAY23NYKCLE-CLE'
+        title='Game 3: New York at Cleveland Winner?'
+        yes_sub='Cleveland' no_sub='Cleveland'
+        result='no' open=2026-05-18T03:39:00Z close=2026-05-24T02:47:09Z event='KXNBAGAME-26MAY23NYKCLE'
+    ticker='KXNBAGAME-26MAY21CLENYK-NYK'
+        title='Game 2: Cleveland at New York Winner?'
+        yes_sub='New York' no_sub='New York'
+        result='yes' open=2026-05-18T03:39:00Z close=2026-05-22T02:44:24Z event='KXNBAGAME-26MAY21CLENYK'
+    ticker='KXNBAGAME-26MAY21CLENYK-CLE'
+        title='Game 2: Cleveland at New York Winner?'
+        yes_sub='Cleveland' no_sub='Cleveland'
+        result='no' open=2026-05-18T03:39:00Z close=2026-05-22T02:44:24Z event='KXNBAGAME-26MAY21CLENYK'
+
+  KXMLBSPREAD (MLB): 6 sampled
+    ticker='KXMLBSPREAD-26MAY232210COLAZ-AZ6'
+        title='Diamondbacks wins by over 5.5 runs?'
+        yes_sub='Diamondbacks wins by over 5.5 runs' no_sub='Diamondbacks wins by over 5.5 runs'
+        result='no' open=2026-05-24T03:02:34Z close=2026-05-24T05:00:06Z event='KXMLBSPREAD-26MAY232210COLAZ'
+    ticker='KXMLBSPREAD-26MAY232210COLAZ-AZ5'
+        title='Diamondbacks wins by over 4.5 runs?'
+        yes_sub='Diamondbacks wins by over 4.5 runs' no_sub='Diamondbacks wins by over 4.5 runs'
+        result='no' open=2026-05-24T03:02:34Z close=2026-05-24T05:00:06Z event='KXMLBSPREAD-26MAY232210COLAZ'
+    ticker='KXMLBSPREAD-26MAY232140ATHSD-SD5'
+        title='Padres wins by over 4.5 runs?'
+        yes_sub='Padres wins by over 4.5 runs' no_sub='Padres wins by over 4.5 runs'
+        result='no' open=2026-05-24T02:56:09Z close=2026-05-24T04:29:56Z event='KXMLBSPREAD-26MAY232140ATHSD'
+    ticker='KXMLBSPREAD-26MAY232205TEXLAA-LAA5'
+        title='Angels wins by over 4.5 runs?'
+        yes_sub='Angels wins by over 4.5 runs' no_sub='Angels wins by over 4.5 runs'
+        result='no' open=2026-05-24T02:21:50Z close=2026-05-24T05:04:56Z event='KXMLBSPREAD-26MAY232205TEXLAA'
+
+  KXMLBF5TOTAL (MLB): 6 sampled
+    ticker='KXMLBF5TOTAL-26MAY231610MINBOS-7'
+        title='Minnesota vs Boston first 5 innings runs?'
+        yes_sub='Over 6.5 runs in the first 5 innings' no_sub='Over 6.5 runs in the first 5 innings'
+        result='no' open=2026-05-23T05:12:00Z close=2026-05-23T21:50:23Z event='KXMLBF5TOTAL-26MAY231610MINBOS'
+    ticker='KXMLBF5TOTAL-26MAY231610MINBOS-6'
+        title='Minnesota vs Boston first 5 innings runs?'
+        yes_sub='Over 5.5 runs in the first 5 innings' no_sub='Over 5.5 runs in the first 5 innings'
+        result='no' open=2026-05-23T05:12:00Z close=2026-05-23T21:50:23Z event='KXMLBF5TOTAL-26MAY231610MINBOS'
+    ticker='KXMLBF5TOTAL-26MAY231610MINBOS-5'
+        title='Minnesota vs Boston first 5 innings runs?'
+        yes_sub='Over 4.5 runs in the first 5 innings' no_sub='Over 4.5 runs in the first 5 innings'
+        result='yes' open=2026-05-23T05:12:00Z close=2026-05-23T21:50:23Z event='KXMLBF5TOTAL-26MAY231610MINBOS'
+    ticker='KXMLBF5TOTAL-26MAY231610MINBOS-4'
+        title='Minnesota vs Boston first 5 innings runs?'
+        yes_sub='Over 3.5 runs in the first 5 innings' no_sub='Over 3.5 runs in the first 5 innings'
+        result='yes' open=2026-05-23T05:12:00Z close=2026-05-23T21:50:23Z event='KXMLBF5TOTAL-26MAY231610MINBOS'
+
+  KXMLBSTGAME (MLB): 6 sampled
+    ticker='KXMLBSTGAME-26MAR241540CLEAZ-CLE'
+        title='Cleveland vs Arizona Winner?'
+        yes_sub='Cleveland' no_sub='Cleveland'
+        result='yes' open=2026-03-22T04:12:00Z close=2026-03-24T22:30:12Z event='KXMLBSTGAME-26MAR241540CLEAZ'
+    ticker='KXMLBSTGAME-26MAR241540CLEAZ-AZ'
+        title='Cleveland vs Arizona Winner?'
+        yes_sub='Arizona' no_sub='Arizona'
+        result='no' open=2026-03-22T04:12:00Z close=2026-03-24T22:30:12Z event='KXMLBSTGAME-26MAR241540CLEAZ'
+    ticker='KXMLBSTGAME-26MAR241405KCTEX-TEX'
+        title='Kansas City vs Texas Winner?'
+        yes_sub='Texas' no_sub='Texas'
+        result='yes' open=2026-03-22T04:12:00Z close=2026-03-24T20:40:32Z event='KXMLBSTGAME-26MAR241405KCTEX'
+    ticker='KXMLBSTGAME-26MAR241405KCTEX-KC'
+        title='Kansas City vs Texas Winner?'
+        yes_sub='Kansas City' no_sub='Kansas City'
+        result='no' open=2026-03-22T04:12:00Z close=2026-03-24T20:40:32Z event='KXMLBSTGAME-26MAR241405KCTEX'
+
+  KXMLBF5SPREAD (MLB): 6 sampled
+    ticker='KXMLBF5SPREAD-26MAY231610MINBOS-MIN3'
+        title='Minnesota wins first 5 innings by over 2.5 runs?'
+        yes_sub='Minnesota -2.5 first 5 innings' no_sub='Minnesota -2.5 first 5 innings'
+        result='yes' open=2026-05-23T05:12:00Z close=2026-05-23T21:50:20Z event='KXMLBF5SPREAD-26MAY231610MINBOS'
+    ticker='KXMLBF5SPREAD-26MAY231610MINBOS-MIN2'
+        title='Minnesota wins first 5 innings by over 1.5 runs?'
+        yes_sub='Minnesota -1.5 first 5 innings' no_sub='Minnesota -1.5 first 5 innings'
+        result='yes' open=2026-05-23T05:12:00Z close=2026-05-23T21:50:19Z event='KXMLBF5SPREAD-26MAY231610MINBOS'
+    ticker='KXMLBF5SPREAD-26MAY231610MINBOS-BOS3'
+        title='Boston wins first 5 innings by over 2.5 runs?'
+        yes_sub='Boston -2.5 first 5 innings' no_sub='Boston -2.5 first 5 innings'
+        result='no' open=2026-05-23T05:12:00Z close=2026-05-23T21:50:19Z event='KXMLBF5SPREAD-26MAY231610MINBOS'
+    ticker='KXMLBF5SPREAD-26MAY231610MINBOS-BOS2'
+        title='Boston wins first 5 innings by over 1.5 runs?'
+        yes_sub='Boston -1.5 first 5 innings' no_sub='Boston -1.5 first 5 innings'
+        result='no' open=2026-05-23T05:12:00Z close=2026-05-23T21:50:19Z event='KXMLBF5SPREAD-26MAY231610MINBOS'
+
+  KXMLBTEAMTOTAL (MLB): 6 sampled
+    ticker='KXMLBTEAMTOTAL-26MAY231610MINBOS-MIN8'
+        title='Will Minnesota score over 7.5 runs?'
+        yes_sub='Minnesota over 7.5 runs scored' no_sub='Minnesota over 7.5 runs scored'
+        result='no' open=2026-05-23T05:12:00Z close=2026-05-23T23:10:00Z event='KXMLBTEAMTOTAL-26MAY231610MINBOS'
+    ticker='KXMLBTEAMTOTAL-26MAY231610MINBOS-MIN7'
+        title='Will Minnesota score over 6.5 runs?'
+        yes_sub='Minnesota over 6.5 runs scored' no_sub='Minnesota over 6.5 runs scored'
+        result='no' open=2026-05-23T05:12:00Z close=2026-05-23T23:09:59Z event='KXMLBTEAMTOTAL-26MAY231610MINBOS'
+    ticker='KXMLBTEAMTOTAL-26MAY231610MINBOS-MIN6'
+        title='Will Minnesota score over 5.5 runs?'
+        yes_sub='Minnesota over 5.5 runs scored' no_sub='Minnesota over 5.5 runs scored'
+        result='no' open=2026-05-23T05:12:00Z close=2026-05-23T23:09:59Z event='KXMLBTEAMTOTAL-26MAY231610MINBOS'
+    ticker='KXMLBTEAMTOTAL-26MAY231610MINBOS-MIN5'
+        title='Will Minnesota score over 4.5 runs?'
+        yes_sub='Minnesota over 4.5 runs scored' no_sub='Minnesota over 4.5 runs scored'
+        result='no' open=2026-05-23T05:12:00Z close=2026-05-23T23:09:59Z event='KXMLBTEAMTOTAL-26MAY231610MINBOS'
+
+  KXMLBTOTAL (MLB): 6 sampled
+    ticker='KXMLBTOTAL-26MAY232210COLAZ-15'
+        title='Colorado vs Arizona Total Runs?'
+        yes_sub='Over 14.5 runs scored' no_sub='Over 14.5 runs scored'
+        result='no' open=2026-05-24T03:26:43Z close=2026-05-24T05:00:09Z event='KXMLBTOTAL-26MAY232210COLAZ'
+    ticker='KXMLBTOTAL-26MAY231915STLCING2-17'
+        title='St. Louis vs Cincinnati Total Runs?'
+        yes_sub='Over 16.5 runs scored' no_sub='Over 16.5 runs scored'
+        result='no' open=2026-05-24T02:42:01Z close=2026-05-24T02:50:06Z event='KXMLBTOTAL-26MAY231915STLCING2'
+    ticker='KXMLBTOTAL-26MAY231915STLCING2-16'
+        title='St. Louis vs Cincinnati Total Runs?'
+        yes_sub='Over 15.5 runs scored' no_sub='Over 15.5 runs scored'
+        result='no' open=2026-05-24T02:12:17Z close=2026-05-24T02:50:06Z event='KXMLBTOTAL-26MAY231915STLCING2'
+    ticker='KXMLBTOTAL-26MAY231915STLCING2-15'
+        title='St. Louis vs Cincinnati Total Runs?'
+        yes_sub='Over 14.5 runs scored' no_sub='Over 14.5 runs scored'
+        result='no' open=2026-05-24T02:12:17Z close=2026-05-24T02:50:05Z event='KXMLBTOTAL-26MAY231915STLCING2'
+
+  KXMLBGAME (MLB): 6 sampled
+    ticker='KXMLBGAME-26MAY232210COLAZ-COL'
+        title='Colorado vs Arizona Winner?'
+        yes_sub='Colorado' no_sub='Colorado'
+        result='no' open=2026-05-21T02:25:00Z close=2026-05-24T05:00:09Z event='KXMLBGAME-26MAY232210COLAZ'
+    ticker='KXMLBGAME-26MAY232210COLAZ-AZ'
+        title='Colorado vs Arizona Winner?'
+        yes_sub='Arizona' no_sub='Arizona'
+        result='yes' open=2026-05-21T02:25:00Z close=2026-05-24T05:00:09Z event='KXMLBGAME-26MAY232210COLAZ'
+    ticker='KXMLBGAME-26MAY232205TEXLAA-TEX'
+        title='Texas vs Los Angeles A Winner?'
+        yes_sub='Texas' no_sub='Texas'
+        result='no' open=2026-05-21T02:25:00Z close=2026-05-24T05:05:01Z event='KXMLBGAME-26MAY232205TEXLAA'
+    ticker='KXMLBGAME-26MAY232205TEXLAA-LAA'
+        title='Texas vs Los Angeles A Winner?'
+        yes_sub='Los Angeles A' no_sub='Los Angeles A'
+        result='yes' open=2026-05-21T02:25:00Z close=2026-05-24T05:05:01Z event='KXMLBGAME-26MAY232205TEXLAA'
+
+  KXNHLGAME (NHL): 6 sampled
+    ticker='KXNHLGAME-26MAY23MTLCAR-MTL'
+        title='Game 2: Montreal at Carolina Winner?'
+        yes_sub='MTL Canadiens' no_sub='MTL Canadiens'
+        result='no' open=2026-05-19T04:06:00Z close=2026-05-24T01:58:51Z event='KXNHLGAME-26MAY23MTLCAR'
+    ticker='KXNHLGAME-26MAY23MTLCAR-CAR'
+        title='Game 2: Montreal at Carolina Winner?'
+        yes_sub='CAR Hurricanes' no_sub='CAR Hurricanes'
+        result='yes' open=2026-05-19T04:06:00Z close=2026-05-24T01:58:51Z event='KXNHLGAME-26MAY23MTLCAR'
+    ticker='KXNHLGAME-26MAY21MTLCAR-MTL'
+        title='Game 1: Montreal at Carolina Winner?'
+        yes_sub='MTL Canadiens' no_sub='MTL Canadiens'
+        result='yes' open=2026-05-19T04:06:00Z close=2026-05-22T02:48:10Z event='KXNHLGAME-26MAY21MTLCAR'
+    ticker='KXNHLGAME-26MAY21MTLCAR-CAR'
+        title='Game 1: Montreal at Carolina Winner?'
+        yes_sub='CAR Hurricanes' no_sub='CAR Hurricanes'
+        result='no' open=2026-05-19T04:06:00Z close=2026-05-22T02:48:10Z event='KXNHLGAME-26MAY21MTLCAR'
+
+  KXNHLSERIESSPREAD (NHL): 6 sampled
+    ticker='KXNHLSERIESSPREAD-26VGKCOLWCF-COL3'
+        title='Will Colorado Avalanche cover -2.5 games in the Vegas Golden Knights vs Colorado Avalanche Western Conference Finals series in the 2026 NHL Playoffs?'
+        yes_sub='Colorado Avalanche -2.5 games' no_sub='Colorado Avalanche -2.5 games'
+        result='no' open=2026-05-15T17:00:00Z close=2026-05-23T02:59:30Z event='KXNHLSERIESSPREAD-26VGKCOLWCF'
+    ticker='KXNHLSERIESSPREAD-26MTLBUFR2-MTL3'
+        title='Will Montreal Canadiens cover -2.5 games in the Montreal Canadiens vs Buffalo Sabres 2nd Round series in the 2026 NHL Playoffs?'
+        yes_sub='Montreal Canadiens -2.5 games' no_sub='Montreal Canadiens -2.5 games'
+        result='no' open=2026-05-04T02:00:00Z close=2026-05-15T01:48:47Z event='KXNHLSERIESSPREAD-26MTLBUFR2'
+    ticker='KXNHLSERIESSPREAD-26MTLBUFR2-MTL2'
+        title='Will Montreal Canadiens cover -1.5 games in the Montreal Canadiens vs Buffalo Sabres 2nd Round series in the 2026 NHL Playoffs?'
+        yes_sub='Montreal Canadiens -1.5 games' no_sub='Montreal Canadiens -1.5 games'
+        result='no' open=2026-05-04T02:00:00Z close=2026-05-17T03:00:18Z event='KXNHLSERIESSPREAD-26MTLBUFR2'
+    ticker='KXNHLSERIESSPREAD-26MTLBUFR2-BUF3'
+        title='Will Buffalo Sabres cover -2.5 games in the Montreal Canadiens vs Buffalo Sabres 2nd Round series in the 2026 NHL Playoffs?'
+        yes_sub='Buffalo Sabres -2.5 games' no_sub='Buffalo Sabres -2.5 games'
+        result='no' open=2026-05-04T02:00:00Z close=2026-05-11T02:05:36Z event='KXNHLSERIESSPREAD-26MTLBUFR2'
+
+  KXNHLTOTAL (NHL): 6 sampled
+    ticker='KXNHLTOTAL-26MAY23MTLCAR-9'
+        title='Montreal vs Carolina: Total Goals'
+        yes_sub='Over 9.5 goals scored' no_sub='Over 9.5 goals scored'
+        result='no' open=2026-05-19T04:06:00Z close=2026-05-24T02:25:02Z event='KXNHLTOTAL-26MAY23MTLCAR'
+    ticker='KXNHLTOTAL-26MAY23MTLCAR-8'
+        title='Montreal vs Carolina: Total Goals'
+        yes_sub='Over 8.5 goals scored' no_sub='Over 8.5 goals scored'
+        result='no' open=2026-05-19T04:06:00Z close=2026-05-24T02:25:02Z event='KXNHLTOTAL-26MAY23MTLCAR'
+    ticker='KXNHLTOTAL-26MAY23MTLCAR-7'
+        title='Montreal vs Carolina: Total Goals'
+        yes_sub='Over 7.5 goals scored' no_sub='Over 7.5 goals scored'
+        result='no' open=2026-05-19T04:06:00Z close=2026-05-24T02:25:02Z event='KXNHLTOTAL-26MAY23MTLCAR'
+    ticker='KXNHLTOTAL-26MAY23MTLCAR-6'
+        title='Montreal vs Carolina: Total Goals'
+        yes_sub='Over 6.5 goals scored' no_sub='Over 6.5 goals scored'
+        result='no' open=2026-05-19T04:06:00Z close=2026-05-24T02:25:02Z event='KXNHLTOTAL-26MAY23MTLCAR'
+
+  KXNHLSERIESGAMES (NHL): 6 sampled
+    ticker='KXNHLSERIESGAMES-26MTLCARECF-5'
+        title='Will there be over 4.5 total games in the Montreal Canadiens vs Carolina Hurricanes Eastern Conference Finals series in the 2026 NHL Playoffs?'
+        yes_sub='Over 4.5 total games' no_sub='Over 4.5 total games'
+        result='yes' open=2026-05-19T15:00:00Z close=2026-05-24T03:40:31Z event='KXNHLSERIESGAMES-26MTLCARECF'
+    ticker='KXNHLSERIESGAMES-26MTLBUFR2-7'
+        title='Will there be over 6.5 total games in the Montreal Canadiens vs Buffalo Sabres 2nd Round series in the 2026 NHL Playoffs?'
+        yes_sub='Over 6.5 total games' no_sub='Over 6.5 total games'
+        result='yes' open=2026-05-04T02:15:00Z close=2026-05-17T03:00:44Z event='KXNHLSERIESGAMES-26MTLBUFR2'
+    ticker='KXNHLSERIESGAMES-26MTLBUFR2-6'
+        title='Will there be over 5.5 total games in the Montreal Canadiens vs Buffalo Sabres 2nd Round series in the 2026 NHL Playoffs?'
+        yes_sub='Over 5.5 total games' no_sub='Over 5.5 total games'
+        result='yes' open=2026-05-04T02:15:00Z close=2026-05-13T02:07:04Z event='KXNHLSERIESGAMES-26MTLBUFR2'
+    ticker='KXNHLSERIESGAMES-26MTLBUFR2-5'
+        title='Will there be over 4.5 total games in the Montreal Canadiens vs Buffalo Sabres 2nd Round series in the 2026 NHL Playoffs?'
+        yes_sub='Over 4.5 total games' no_sub='Over 4.5 total games'
+        result='yes' open=2026-05-04T02:15:00Z close=2026-05-09T05:48:03Z event='KXNHLSERIESGAMES-26MTLBUFR2'
+
+  KXNHLSPREAD (NHL): 6 sampled
+    ticker='KXNHLSPREAD-26MAY23MTLCAR-MTL2'
+        title='Montreal wins by over 2.5 goals?'
+        yes_sub='Montreal wins by over 2.5 goals' no_sub='Montreal wins by over 2.5 goals'
+        result='no' open=2026-05-19T04:06:00Z close=2026-05-24T02:25:03Z event='KXNHLSPREAD-26MAY23MTLCAR'
+    ticker='KXNHLSPREAD-26MAY23MTLCAR-MTL1'
+        title='Montreal wins by over 1.5 goals?'
+        yes_sub='Montreal wins by over 1.5 goals' no_sub='Montreal wins by over 1.5 goals'
+        result='no' open=2026-05-19T04:06:00Z close=2026-05-24T02:25:02Z event='KXNHLSPREAD-26MAY23MTLCAR'
+    ticker='KXNHLSPREAD-26MAY23MTLCAR-CAR2'
+        title='Carolina wins by over 2.5 goals?'
+        yes_sub='Carolina wins by over 2.5 goals' no_sub='Carolina wins by over 2.5 goals'
+        result='no' open=2026-05-19T04:06:00Z close=2026-05-24T02:25:02Z event='KXNHLSPREAD-26MAY23MTLCAR'
+    ticker='KXNHLSPREAD-26MAY23MTLCAR-CAR1'
+        title='Carolina wins by over 1.5 goals?'
+        yes_sub='Carolina wins by over 1.5 goals' no_sub='Carolina wins by over 1.5 goals'
+        result='no' open=2026-05-19T04:06:00Z close=2026-05-24T02:25:02Z event='KXNHLSPREAD-26MAY23MTLCAR'
+
+======================================================================
+B  Polymarket recent closed markets per league, classified
+======================================================================
+
+  NBA: moneyline?=541 spread=106 total=378
+    [spread] slug='nba-cle-nyk-2026-05-21-1h-spread-home-3pt5'
+        question='1H Spread: Knicks (-3.5)' outcomes=['Knicks', 'Cavaliers']
+        line=3.5 groupItemTitle='1H Spread -3.5' sportsMarketType='first_half_spreads' gameStartTime='2026-05-22 00:00:00+00'
+    [spread] slug='nba-cle-nyk-2026-05-21-spread-home-14pt5'
+        question='Spread: Knicks (-14.5)' outcomes=['Knicks', 'Cavaliers']
+        line=-14.5 groupItemTitle='Spread -14.5' sportsMarketType='spreads' gameStartTime='2026-05-22 00:00:00+00'
+    [total] slug='nba-cle-nyk-2026-05-21-total-215pt5'
+        question='Cavaliers vs. Knicks: O/U 215.5' outcomes=['Over', 'Under']
+        line=215.5 groupItemTitle='O/U 215.5' sportsMarketType='totals' gameStartTime='2026-05-22 00:00:00+00'
+    [total] slug='nba-cle-nyk-2026-05-21-rebounds-evan-mobley-8pt5'
+        question='Evan Mobley: Rebounds O/U 8.5' outcomes=['Yes', 'No']
+        line=8.5 groupItemTitle='Evan Mobley: Rebounds O/U 8.5' sportsMarketType='rebounds' gameStartTime='2026-05-22 00:00:00+00'
+    [moneyline?] slug='nba-cle-nyk-2026-05-21-1h-moneyline'
+        question='Cavaliers vs. Knicks: 1H Moneyline' outcomes=['Cavaliers', 'Knicks']
+        line=None groupItemTitle='1H Moneyline' sportsMarketType='first_half_moneyline' gameStartTime='2026-05-22 00:00:00+00'
+    [moneyline?] slug='nba-cle-nyk-2026-05-21'
+        question='Cavaliers vs. Knicks' outcomes=['Cavaliers', 'Knicks']
+        line=None groupItemTitle=None sportsMarketType='moneyline' gameStartTime='2026-05-22 00:00:00+00'
+
+  MLB: moneyline?=60 spread=220 total=261
+    [spread] slug='mlb-nym-mia-2026-05-23-spread-away-1pt5'
+        question='Spread: New York Mets (-1.5)' outcomes=['New York Mets', 'Miami Marlins']
+        line=-1.5 groupItemTitle='Spread -1.5' sportsMarketType='spreads' gameStartTime='2026-05-23 20:10:00+00'
+    [spread] slug='mlb-nym-mia-2026-05-23-spread-home-3pt5'
+        question='Spread: Miami Marlins (-3.5)' outcomes=['Miami Marlins', 'New York Mets']
+        line=-3.5 groupItemTitle='Spread -3.5' sportsMarketType='spreads' gameStartTime='2026-05-23 20:10:00+00'
+    [total] slug='mlb-nym-mia-2026-05-23-total-7pt5'
+        question='New York Mets vs. Miami Marlins: O/U 7.5' outcomes=['Over', 'Under']
+        line=7.5 groupItemTitle='O/U 7.5' sportsMarketType='totals' gameStartTime='2026-05-23 20:10:00+00'
+    [total] slug='mlb-nym-mia-2026-05-23-total-10pt5'
+        question='New York Mets vs. Miami Marlins: O/U 10.5' outcomes=['Over', 'Under']
+        line=10.5 groupItemTitle='O/U 10.5' sportsMarketType='totals' gameStartTime='2026-05-23 20:10:00+00'
+    [moneyline?] slug='mlb-nym-mia-2026-05-23'
+        question='New York Mets vs. Miami Marlins' outcomes=['New York Mets', 'Miami Marlins']
+        line=None groupItemTitle=None sportsMarketType='moneyline' gameStartTime='2026-05-23 20:10:00+00'
+    [moneyline?] slug='mlb-nym-mia-2026-05-23-nrfi'
+        question='Will there be a run scored in the first inning?: New York Mets vs. Miami Marlins' outcomes=['Yes', 'No']
+        line=None groupItemTitle='NRFI' sportsMarketType='nrfi' gameStartTime='2026-05-23 20:10:00+00'
+
+  NHL: moneyline?=28 spread=48 total=113
+    [spread] slug='nhl-mon-car-2026-05-23-spread-home-1pt5'
+        question='Spread: Hurricanes (-1.5)' outcomes=['Hurricanes', 'Canadiens']
+        line=-1.5 groupItemTitle='Spread -1.5' sportsMarketType='spreads' gameStartTime='2026-05-23 23:00:00+00'
+    [spread] slug='nhl-mon-car-2026-05-23-spread-home-2pt5'
+        question='Spread: Hurricanes (-2.5)' outcomes=['Hurricanes', 'Canadiens']
+        line=-2.5 groupItemTitle='Spread -2.5' sportsMarketType='spreads' gameStartTime='2026-05-23 23:00:00+00'
+    [total] slug='nhl-mon-car-2026-05-23-total-4pt5'
+        question='Canadiens vs. Hurricanes: O/U 4.5' outcomes=['Over', 'Under']
+        line=4.5 groupItemTitle='O/U 4.5' sportsMarketType='totals' gameStartTime='2026-05-23 23:00:00+00'
+    [total] slug='nhl-mon-car-2026-05-23-total-5pt5'
+        question='Canadiens vs. Hurricanes: O/U 5.5' outcomes=['Over', 'Under']
+        line=5.5 groupItemTitle='O/U 5.5' sportsMarketType='totals' gameStartTime='2026-05-23 23:00:00+00'
+    [moneyline?] slug='nhl-mon-car-2026-05-23'
+        question='Canadiens vs. Hurricanes' outcomes=['Canadiens', 'Hurricanes']
+        line=None groupItemTitle=None sportsMarketType='moneyline' gameStartTime='2026-05-23 23:00:00+00'
+    [moneyline?] slug='nhl-mon-car-2026-05-21'
+        question='Canadiens vs. Hurricanes' outcomes=['Canadiens', 'Hurricanes']
+        line=None groupItemTitle=None sportsMarketType='moneyline' gameStartTime='2026-05-22 00:00:00+00'
+
+======================================================================
+PROBE 5 COMPLETE
+======================================================================

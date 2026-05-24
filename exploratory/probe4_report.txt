@@ -1,0 +1,34 @@
+
+======================================================================
+NBA  most-recent closed events (order=startDate desc)
+======================================================================
+  candidate game markets w/ volume: 1339
+    slug='nba-sas-okc-2026-05-18' game=2026-05-19 00:30:00+00 volClob=15241938 outcomes=['Spurs', 'Thunder']
+      token[0] 6858049357623687... -> 69 points  first={'t': 1778932812, 'p': 0.305} last={'t': 1779177604, 'p': 0.9995}
+      token[1] 3359875547132695... -> 69 points  first={'t': 1778932812, 'p': 0.695} last={'t': 1779177604, 'p': 0.0005}
+    slug='nba-sas-okc-2026-05-20' game=2026-05-21 00:30:00+00 volClob=13406166 outcomes=['Spurs', 'Thunder']
+      token[0] 5226351779488598... -> 112 points  first={'t': 1778932814, 'p': 0.495} last={'t': 1779332410, 'p': 0.036}
+      token[1] 1157077151673732... -> 112 points  first={'t': 1778932812, 'p': 0.505} last={'t': 1779332410, 'p': 0.964}
+    slug='nba-cle-nyk-2026-05-19' game=2026-05-20 00:00:00+00 volClob=12577799 outcomes=['Cavaliers', 'Knicks']
+      token[0] 9181127169093976... -> 47 points  first={'t': 1779080419, 'p': 0.305} last={'t': 1779246007, 'p': 0.0005}
+      token[1] 9034107361032851... -> 47 points  first={'t': 1779080420, 'p': 0.695} last={'t': 1779246007, 'p': 0.9995}
+
+======================================================================
+MLB  most-recent closed events (order=startDate desc)
+======================================================================
+  candidate game markets w/ volume: 1076
+    slug='mlb-atl-mia-2026-05-19' game=2026-05-19 20:10:00+00 volClob=2639325 outcomes=['Atlanta Braves', 'Miami Marlins']
+      token[0] 3589714576625931... -> 153 points  first={'t': 1778680809, 'p': 0.5} last={'t': 1779231609, 'p': 0.9755}
+      token[1] 1812477604637828... -> 153 points  first={'t': 1778680807, 'p': 0.5} last={'t': 1779231607, 'p': 0.0245}
+    slug='mlb-oak-laa-2026-05-21' game=2026-05-22 01:38:00+00 volClob=1442510 outcomes=['Athletics', 'Los Angeles Angels']
+      token[0] 3018850981120652... -> 159 points  first={'t': 1778857219, 'p': 0.5} last={'t': 1779426015, 'p': 0.9995}
+      token[1] 7877272715652590... -> 159 points  first={'t': 1778857213, 'p': 0.5} last={'t': 1779426013, 'p': 0.0005}
+    slug='mlb-sf-ari-2026-05-20' game=2026-05-20 19:40:00+00 volClob=1354966 outcomes=['San Francisco Giants', 'Arizona Diamondbacks']
+      token[0] 4371591176123520... -> 154 points  first={'t': 1778767208, 'p': 0.5} last={'t': 1779321605, 'p': 0.0005}
+      token[1] 7849294169362199... -> 154 points  first={'t': 1778767210, 'p': 0.5} last={'t': 1779321617, 'p': 0.9995}
+
+======================================================================
+PROBE 4 COMPLETE
+======================================================================
+If recent game tokens return non-empty price histories -> data layer
+is viable on BOTH platforms; proceed to the matcher.

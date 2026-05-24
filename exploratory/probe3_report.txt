@@ -1,0 +1,46 @@
+
+======================================================================
+1  direct tag lookup by slug  GET /tags/slug/{league}
+======================================================================
+  NBA: id=745 label=NBA slug=nba
+  NFL: id=450 label=NFL slug=nfl
+  MLB: id=100381 label=MLB slug=mlb
+  NHL: id=899 label=NHL slug=nhl
+
+======================================================================
+2  events by tag  GET /events?tag_id=&closed=true
+======================================================================
+  NBA: 40 closed events
+    event slug='nba-play-in-lakers-vs-pelicans' title='NBA Play-In: Lakers vs Pelicans' markets=1
+        mkt slug='nba-play-in-lakers-vs-pelicans' q='NBA Play-In: Lakers vs Pelicans'
+            outcomes=['Lakers', 'Pelicans'] gameStartTime=None sportsMarketType=None tokens=2
+    event slug='nba-play-in-warriors-vs-kings' title='NBA Play-In: Warriors vs Kings' markets=1
+        mkt slug='nba-play-in-warriors-vs-kings' q='NBA Play-In: Warriors vs Kings'
+            outcomes=['Warriors', 'Kings'] gameStartTime=None sportsMarketType=None tokens=2
+    event slug='nba-play-in-heat-vs-76ers' title='NBA Play-In: Heat vs 76ers' markets=1
+        mkt slug='nba-play-in-heat-vs-76ers' q='NBA Play-In: Heat vs 76ers'
+            outcomes=['Heat', '76ers'] gameStartTime=None sportsMarketType=None tokens=2
+    event slug='nba-play-in-hawks-vs-bulls' title='NBA Play-In: Hawks vs Bulls' markets=1
+        mkt slug='nba-play-in-hawks-vs-bulls' q='NBA Play-In: Hawks vs Bulls'
+            outcomes=['Hawks', 'Bulls'] gameStartTime=None sportsMarketType=None tokens=2
+    event slug='nba-dailies-2024-04-20' title='NBA' markets=4
+        mkt slug='nba-min-phx-2024-04-20' q='Timberwolves vs. Suns'
+            outcomes=['Timberwolves', 'Suns'] gameStartTime=2024-04-20 19:30:00+00 sportsMarketType=None tokens=2
+        mkt slug='nba-cle-orl-2024-04-20' q='Cavaliers vs. Magic'
+            outcomes=['Cavaliers', 'Magic'] gameStartTime=None sportsMarketType=None tokens=2
+        mkt slug='nba-den-lal-2024-04-20' q='Nuggets vs. Lakers'
+            outcomes=['Nuggets', 'Lakers'] gameStartTime=2024-04-21 00:30:00+00 sportsMarketType=None tokens=2
+
+======================================================================
+3  markets by tag  GET /markets?tag_id=&closed=true (fallback)
+======================================================================
+
+======================================================================
+4  prices-history for a game token
+======================================================================
+  slug='nba-min-phx-2024-04-20' token=132481295449939990...
+  prices-history -> 0 points
+
+======================================================================
+PROBE 3 COMPLETE
+======================================================================

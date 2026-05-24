@@ -1,0 +1,23 @@
+ROBUSTNESS PACK
+======================================================================
+
+Cross-platform spread — median & mean with 95% CI (cluster bootstrap by pair):
+  all types: median 0.50c [0.50, 0.50]  mean 1.13c [1.09, 1.16]
+  moneyline  1.00c  [1.00, 1.00]
+  spread     0.50c  [0.50, 0.50]
+  total      0.50c  [0.50, 0.50]
+
+Moneyline Brier difference (Kalshi - Polymarket), 95% CI (bootstrap by game):
+  n=499  diff=-0.0002  [-0.0009, +0.0004]  => CI contains 0: indistinguishable
+
+Liquidity-threshold sensitivity (Phase-1 spread, Polymarket volumeClob cut):
+       cut   pairs  buckets  median_c   mean_c  %>fees
+      5000    2637    80966      0.50     1.13      79
+     20000    1411    58748      1.00     1.12      81
+    100000     795    43915      1.00     1.21      85
+
+Per-league moneyline calibration (pre-game, Kalshi):
+  league     n   base   Brier    clim   skill    ECE
+  MLB      399  0.501  0.2489  0.2500    0.4%  0.031
+  NBA       52  0.404  0.2124  0.2408   11.8%  0.120
+  NHL       48  0.500  0.2352  0.2500    5.9%  0.085

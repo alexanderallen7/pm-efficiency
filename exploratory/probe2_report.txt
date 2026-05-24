@@ -1,0 +1,54 @@
+
+======================================================================
+A1  Kalshi LIVE candlesticks for a recently-settled MLS game
+======================================================================
+  KXMLSGAME-26MAY23LAGHOU-TIE open=2026-05-17T00:07:00Z close=2026-05-24T04:40:04Z
+  live candlesticks interval=60m -> 163
+    sample: {'end_period_ts': 1779292800, 'open_interest_fp': '27.61', 'price': {'previous_dollars': '0.2700'}, 'volume_fp': '0.00', 'yes_ask': {'close_dollars': '0.2400', 'high_dollars': '0.2400', 'low_dollars': '0.2400', 'open_dollars': '0.2400'}, 'yes_bid': {'close_dollars': '0.2300', 'high_dollars': '0.2300', 'low_dollars': '0.2300', 'open_dollars': '0.2300'}}
+
+======================================================================
+A2  Kalshi /historical candlesticks for an OLDER settled market
+======================================================================
+  KXKNVBCUPADVANCE-26APR19AZANIJ-NIJ open=2026-04-18T00:05:00Z close=2026-04-19T18:25:30Z
+  historical FAILED: HTTPError('404 Client Error: Not Found for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXKNVBCUPADVANCE-26APR19AZANIJ-NIJ/candlesticks?start_ts=1776470700&end_ts=1776623130&period_interval=60')
+  (fallback) live candlesticks -> 35
+    sample: {'end_period_ts': 1776546000, 'open_interest_fp': '0.00', 'price': {}, 'volume_fp': '0.00', 'yes_ask': {'close_dollars': '0.5200', 'high_dollars': '0.5400', 'low_dollars': '0.5200', 'open_dollars': '0.5300'}, 'yes_bid': {'close_dollars': '0.4800', 'high_dollars': '0.4900', 'low_dollars': '0.0900', 'open_dollars': '0.4900'}}
+
+======================================================================
+B1  Polymarket tag taxonomy (find league tags)
+======================================================================
+  total tags pulled: 100
+  no exact league tags; sample tags:
+    id=101867 slug=product-marekt-fit label=product marekt fit
+    id=1512 slug=caitlin-clark label=caitlin clark
+    id=100601 slug=virgins label=virgins
+    id=101025 slug=viktoria-plzen label=Viktoria Plzen
+    id=101457 slug=jerry-after-dark label=Jerry After Dark
+    id=101655 slug=wildfire label=Wildfire
+    id=100344 slug=house-races label=House Races
+    id=100392 slug=redbull label=redbull
+    id=100257 slug=keith-gill label=keith gill
+    id=733 slug=haniyeh label=haniyeh
+    id=101896 slug=bat label=bat
+    id=100626 slug=europa-league label=Europa League
+    id=101026 slug=fdic label=FDIC
+    id=757 slug=legal-cases label=legal cases
+    id=933 slug=federal-government label=federal government
+    id=102136 slug=timothee-chalamet label=Timothée Chalamet
+    id=790 slug=controversies label=controversies
+    id=103813 slug=major-league-cricket label=Major League Cricket
+    id=1571 slug=popularity label=popularity
+    id=945 slug=michelle-obama label=michelle obama
+
+======================================================================
+B2  Polymarket game markets via tag filter
+======================================================================
+
+======================================================================
+B3  Polymarket prices-history for a game token
+======================================================================
+  no game market with tokens found.
+
+======================================================================
+PROBE 2 COMPLETE
+======================================================================

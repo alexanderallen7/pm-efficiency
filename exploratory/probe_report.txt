@@ -1,0 +1,94 @@
+
+======================================================================
+KALSHI 1/3  sports series discovery (GET /series?category=Sports)
+======================================================================
+  sports series found: 2018
+    KXSURF           Surfing
+    KXPGAR1LEAD      PGA Round 1 Leader
+    KXMLSGAME        Major League Soccer Game
+    KXNFLREDZONEBRANDADS Redzone week 1 brand ads
+    KXWT20WORLDCUP   Women's T20 World Cup Winner
+    KXLEADERMLBDOUBLES MLB Doubles Leader
+    KXPERLIGA1GAME   Peru Liga 1 Game
+    KXCOPPAITALIASPREAD Copa Italia Spread
+    KXMLBDIVWINNER   MLB divisions
+    KXNHLADAMS       NHL Jack Adams Award
+    KXKNVBCUPADVANCE KNVB Cup Advance
+    KXNBALOTTERYODDS NBA Lottery Winner Odds
+    KXNBAWINRECORD   OKC NBA Win Record
+    KXWTADDF         WTA Tour Dubai Duty Free
+    KXNCAAMBAPRANK   College Basketball AP Poll
+    KXNCAAFBB10      Big Ten Champion
+    KXWSNL           MLB National League champion
+    KXNHLWINS        NHL wins 
+    KXMLBKS          Pro Baseball Strikeouts
+    KXATPRETIRE      Will Djokovic Retire?
+    KXNFLLEADERPINT  Pro Football P INT Leader
+    KXCONMEBOLSUD    CONMEBOL Sudamericana
+    KXMLBWINS-COL    Pro baseball wins Colorado
+    KXNFLTEAM1POS    What position will Team select with first pick
+    KXNFLLASTPICKPOS NFL Last Pick of the Draft Position
+
+======================================================================
+KALSHI 2/3  recently-settled sports markets (bounded scan)
+======================================================================
+    KXPGAR1LEAD: >=50 settled; e.g. KXPGAR1LEAD-THCCBN26-FAG result='no' close=2026-05-22T01:21:04Z
+    KXMLSGAME: >=50 settled; e.g. KXMLSGAME-26MAY23LAGHOU-TIE result='yes' close=2026-05-24T04:40:04Z
+    KXPERLIGA1GAME: >=50 settled; e.g. KXPERLIGA1GAME-26MAY23ALICHA-TIE result='no' close=2026-05-24T03:32:11Z
+    KXCOPPAITALIASPREAD: >=8 settled; e.g. KXCOPPAITALIASPREAD-26MAY13LAZINT-LAZ2 result='no' close=2026-05-13T20:56:32Z
+    KXKNVBCUPADVANCE: >=2 settled; e.g. KXKNVBCUPADVANCE-26APR19AZANIJ-NIJ result='no' close=2026-04-19T18:25:30Z
+    KXNBALOTTERYODDS: >=4 settled; e.g. KXNBALOTTERYODDS-26-9-13 result='no' close=2026-05-10T19:26:22Z
+    KXMLBKS: >=50 settled; e.g. KXMLBKS-26MAY231915STLCING2-STLKLEAHY62-8 result='yes' close=2026-05-24T02:51:02Z
+    KXNFLTEAM1POS: >=50 settled; e.g. KXNFLTEAM1POS-26WAS-WR result='no' close=2026-04-24T00:51:41Z
+    KXNFLLASTPICKPOS: >=9 settled; e.g. KXNFLLASTPICKPOS-26-WR result='no' close=2026-04-26T00:15:58Z
+
+======================================================================
+KALSHI 3/3  historical candlestick retention for a settled market
+======================================================================
+  market=KXMLSGAME-26MAY23LAGHOU-TIE window=1778388004..1779597604 interval=60m
+  candlestick fetch FAILED: HTTPError('404 Client Error: Not Found for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXMLSGAME-26MAY23LAGHOU-TIE/candlesticks?start_ts=1778388004&end_ts=1779597604&period_interval=60')
+
+======================================================================
+POLYMARKET 1/2  closed markets + sports metadata + clobTokenIds
+======================================================================
+  closed markets sampled (recent-first): 100
+  of those, look sports-like by title/slug: 6
+    slug='onefootball-fdv-above-800m-one-day-after-launch-427-259'
+        question='OneFootball FDV above $800M one day after launch?'
+        outcomes=['Yes', 'No'] closed=True conditionId=0x1d4197f03a... tokens=2
+        startDate=2026-03-27T21:55:35.085Z endDate=2028-01-01T05:00:00Z gameStartTime=None
+    slug='onefootball-fdv-above-300m-one-day-after-launch-783-187'
+        question='OneFootball FDV above $300M one day after launch?'
+        outcomes=['Yes', 'No'] closed=True conditionId=0xd99c778d29... tokens=2
+        startDate=2026-03-27T21:55:30.263Z endDate=2028-01-01T05:00:00Z gameStartTime=None
+    slug='onefootball-fdv-above-50m-one-day-after-launch-281-682'
+        question='OneFootball FDV above $50M one day after launch?'
+        outcomes=['Yes', 'No'] closed=True conditionId=0x0a5e3143e3... tokens=2
+        startDate=2026-03-27T21:55:33.089Z endDate=2028-01-01T05:00:00Z gameStartTime=None
+    slug='onefootball-fdv-above-2b-one-day-after-launch-486-184'
+        question='OneFootball FDV above $2B one day after launch?'
+        outcomes=['Yes', 'No'] closed=True conditionId=0x441564c6dd... tokens=2
+        startDate=2026-03-27T21:55:32.835Z endDate=2028-01-01T05:00:00Z gameStartTime=None
+    slug='onefootball-fdv-above-35m-one-day-after-launch-727'
+        question='OneFootball FDV above $35M one day after launch?'
+        outcomes=['Yes', 'No'] closed=True conditionId=0xdf4505b4b7... tokens=2
+        startDate=2026-04-09T22:58:17.29941Z endDate=2028-01-01T05:00:00Z gameStartTime=None
+    slug='onefootball-fdv-above-200m-one-day-after-launch-732-578'
+        question='OneFootball FDV above $200M one day after launch?'
+        outcomes=['Yes', 'No'] closed=True conditionId=0x313e381f1a... tokens=2
+        startDate=2026-03-27T21:55:30.944Z endDate=2028-01-01T05:00:00Z gameStartTime=None
+
+  available fields on a sports-like market object:
+    ['acceptingOrders', 'acceptingOrdersTimestamp', 'active', 'approved', 'archived', 'automaticallyActive', 'automaticallyResolved', 'bestAsk', 'clearBookOnStart', 'clobTokenIds', 'closed', 'closedTime', 'conditionId', 'createdAt', 'customLiveness', 'cyom', 'deploying', 'deployingTimestamp', 'description', 'enableOrderBook', 'endDate', 'endDateIso', 'events', 'featured', 'feeSchedule', 'feeType', 'feesEnabled', 'funded', 'groupItemThreshold', 'groupItemTitle', 'hasReviewedDates', 'holdingRewardsEnabled', 'icon', 'id', 'image', 'lastTradePrice', 'makerBaseFee', 'manualActivation', 'marketMakerAddress', 'negRisk', 'negRiskOther', 'negRiskRequestID', 'new', 'oneDayPriceChange', 'oneWeekPriceChange', 'orderMinSize', 'orderPriceMinTickSize', 'outcomePrices', 'outcomes', 'pagerDutyNotificationEnabled', 'pendingDeployment', 'question', 'questionID', 'ready', 'requiresTranslation', 'resolutionSource', 'resolvedBy', 'restricted', 'rewardsMaxSpread', 'rewardsMinSize', 'rfqEnabled', 'seriesColor', 'showGmpOutcome', 'showGmpSeries', 'slug', 'spread', 'startDate', 'startDateIso', 'submitted_by', 'takerBaseFee', 'umaBond', 'umaEndDate', 'umaResolutionStatus', 'umaResolutionStatuses', 'umaReward', 'updatedAt', 'volume', 'volumeClob', 'volumeNum']
+
+======================================================================
+POLYMARKET 2/2  prices-history retention for a CLOSED market
+======================================================================
+  slug='onefootball-fdv-above-800m-one-day-after-launch-427-259' token=101346205698578401...
+  prices-history points returned: 0
+
+======================================================================
+PROBE COMPLETE
+======================================================================
+Review: are historical prices retained on BOTH sides for resolved
+markets, and is there plausible same-game overlap? If yes -> matcher.

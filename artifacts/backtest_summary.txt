@@ -1,0 +1,29 @@
+PAPER-TRADE BACKTEST — idealized cross-platform arbitrage
+======================================================================
+Locked profit per executed pair = gap - round-trip fees - 2*exec_cost.
+UPPER BOUND: assumes simultaneous mid-to-mid fills, no Polymarket book
+depth/slippage, no capital-time cost. The haircut column shows erosion.
+
+matched pairs with aligned price history: 2637
+ exec/leg  entered     %  tot PnL($)  mean(c) median(c)
+     0.0c     2074    79       89.69     4.32      0.76
+     0.5c     1196    45       81.20     6.79      2.45
+     1.0c      907    34       75.02     8.27      4.05
+
+By market type (exec cost = 0):
+  type        pairs  entered     %  mean(c)
+  moneyline     499      466    93     3.71
+  spread        857      638    74     4.40
+  total        1281      970    76     4.57
+
+Reading (honest):
+- The TYPICAL locked edge is tiny: median ~0.8c per executed pair. The higher
+  mean (~4c) is driven by a right tail of large gaps that are almost certainly
+  STALE hourly-snapshot artifacts — during fast/in-game moves the two platforms'
+  last-in-hour prices are not simultaneously executable, so that tail is not
+  real capturable arbitrage (mean is the wrong central tendency here).
+- A modest 1c/leg execution haircut removes >half the opportunities
+  (79% -> 34% entered); the rising mean across haircuts is survivorship
+  (only the biggest, likely-stale gaps clear the higher bar), not a real edge.
+- Net: after realistic frictions there is no standalone arbitrage edge —
+  consistent with two efficient, tightly-coupled venues (Phases 1-2).

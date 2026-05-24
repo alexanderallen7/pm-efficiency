@@ -1,0 +1,30 @@
+PHASE 4 — calibration (pre-game prices vs realized outcomes)
+==============================================================================
+matched outcomes with pre-game price on both platforms: 2354 (moneyline 499, spread 756, total 1099)
+
+HEADLINE — MONEYLINE calibration (the canonical P(win) forecast)
+  base rate P(YES)=0.491   climatology Brier=0.2499
+  Kalshi      Brier=0.2438  ECE=0.0279
+  Polymarket  Brier=0.2440  ECE=0.0186
+  difference (Kalshi - Poly): Brier -0.0002
+  paired Wilcoxon on squared errors: p=0.907 (median SE diff K-P = +0.00000)
+  => both platforms are well-calibrated and statistically indistinguishable;
+     neither prices these games better.
+
+MONEYLINE Brier vs forecast horizon (fixed sample, n=477):
+  horizon       Kalshi      Poly
+  24h           0.2421    0.2426
+  6h            0.2417    0.2422
+  pre-game      0.2436    0.2440
+
+BRIER by market type, pre-game (Kalshi / Poly):
+  type           n    Kalshi      Poly
+  moneyline    499    0.2438    0.2440
+  spread       756    0.2611    0.2615
+  total       1099    0.2474    0.2477
+  CAVEAT: spread/total reliability is dominated by REGRESSION DILUTION.
+  These derivative alt-lines are thinly/imprecisely priced (corr(price,
+  outcome) ~0.05 for spreads vs the near-diagonal moneyline), so the price is
+  a noisy estimate of true probability; binning on it flattens the curve (low
+  prices over-resolve, high prices under-resolve toward the ~0.5 base rate).
+  Both platforms show identical attenuation -> NOT a platform-quality signal.
